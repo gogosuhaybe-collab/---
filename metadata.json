@@ -1,0 +1,6 @@
+{
+  "name": "أكاديمية الشينوبي",
+  "description": "تطبيق لتحويل عينيك إلى شوريكان وشارينغان، وتعلم جميع حركات وأختام ناروتو، وتعلم رسم شخصيات الأنمي خطوة بخطوة.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

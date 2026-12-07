@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">أكاديمية الشينوبي</string>
+    <string name="nav_eye_studio">عين الشوريكان</string>
+    <string name="nav_jutsu_academy">حركات ناروتو</string>
+    <string name="nav_drawing_studio">رسم الشخصيات</string>
+    <string name="camera_permission_title">تفعيل كاميرا السحر</string>
+    <string name="camera_permission_desc">امنح الإذن للكاميرا لتتحول عيناك مباشرة إلى شوريكان وشارينغان متوهجة</string>
+    <string name="grant_camera_permission">تفعيل الكاميرا</string>
+    <string name="select_photo">اختيار صورة</string>
+    <string name="save_enchanted_photo">حفظ الصورة</string>
+    <string name="share_enchanted_photo">مشاركة</string>
+</resources>
